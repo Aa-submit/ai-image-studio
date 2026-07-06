@@ -239,7 +239,7 @@ textarea:focus {
 
 .control-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
 }
 
@@ -259,22 +259,6 @@ select {
   border: 1px solid rgba(148, 163, 184, 0.24);
   border-radius: 15px;
   outline: none;
-}
-
-
-.model-hint {
-  margin-top: 14px;
-  padding: 12px 14px;
-  color: #c7d2fe;
-  background: rgba(99, 102, 241, 0.12);
-  border: 1px solid rgba(129, 140, 248, 0.22);
-  border-radius: 15px;
-  font-size: 13px;
-  line-height: 1.65;
-}
-
-.model-hint strong {
-  color: #ffffff;
 }
 
 .generate-button {
@@ -360,13 +344,6 @@ select {
   gap: 14px;
   color: #cbd5e1;
   text-align: center;
-}
-
-.loader small {
-  max-width: 280px;
-  color: #94a3b8;
-  font-size: 12px;
-  line-height: 1.6;
 }
 
 .loader span {
@@ -529,4 +506,28 @@ select {
   .image-stage {
     min-height: 340px;
   }
+
+  textarea {
+    min-height: 150px;
+  }
+}
+
+.notice-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  color: #bfdbfe;
+  background: rgba(30, 64, 175, 0.22);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  border-radius: 14px;
+  line-height: 1.5;
+}
+
+.loader small {
+  max-width: 260px;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.gallery-card {
+  cursor: pointer;
 }
